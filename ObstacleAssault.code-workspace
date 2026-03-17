@@ -1,0 +1,588 @@
+{
+	"folders": [
+		{
+			"name": "ObstacleAssault",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/Volumes/developer/ue/UE_5.7"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.mac": {
+			"PATH": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64:${env:PATH}",
+			"DOTNET_ROOT": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64",
+			"DOTNET_HOST_PATH": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "ObstacleAssault Mac Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssault Mac Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssault Mac DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssault Mac Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Test",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Test",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssault Mac Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Test",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Shipping",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Shipping",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssault Mac Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssault Mac Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssault",
+					"Mac",
+					"Shipping",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssaultEditor Mac Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Debug",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssaultEditor Mac DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"DebugGame",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ObstacleAssaultEditor Mac Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			},
+			{
+				"label": "ObstacleAssaultEditor Mac Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Mac/Build.sh",
+				"args": [
+					"ObstacleAssaultEditor",
+					"Mac",
+					"Development",
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/Volumes/developer/ue/UE_5.7"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch ObstacleAssault (Debug)",
+				"request": "launch",
+				"program": "/Volumes/developer/game/ObstacleAssault/Binaries/Mac/UnrealGame-Mac-Debug.app/Contents/MacOS/UnrealGame-Mac-Debug",
+				"preLaunchTask": "ObstacleAssault Mac Debug Build",
+				"args": [
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssault (DebugGame)",
+				"request": "launch",
+				"program": "/Volumes/developer/game/ObstacleAssault/Binaries/Mac/UnrealGame-Mac-DebugGame.app/Contents/MacOS/UnrealGame-Mac-DebugGame",
+				"preLaunchTask": "ObstacleAssault Mac DebugGame Build",
+				"args": [
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssault (Development)",
+				"request": "launch",
+				"program": "/Volumes/developer/game/ObstacleAssault/Binaries/Mac/UnrealGame.app/Contents/MacOS/UnrealGame",
+				"preLaunchTask": "ObstacleAssault Mac Development Build",
+				"args": [
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssault (Test)",
+				"request": "launch",
+				"program": "/Volumes/developer/game/ObstacleAssault/Binaries/Mac/UnrealGame-Mac-Test.app/Contents/MacOS/UnrealGame-Mac-Test",
+				"preLaunchTask": "ObstacleAssault Mac Test Build",
+				"args": [
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssault (Shipping)",
+				"request": "launch",
+				"program": "/Volumes/developer/game/ObstacleAssault/Binaries/Mac/UnrealGame-Mac-Shipping.app/Contents/MacOS/UnrealGame-Mac-Shipping",
+				"preLaunchTask": "ObstacleAssault Mac Shipping Build",
+				"args": [
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssaultEditor (Debug)",
+				"request": "launch",
+				"program": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/Mac/UnrealEditor-Mac-Debug.app/Contents/MacOS/UnrealEditor-Mac-Debug",
+				"preLaunchTask": "ObstacleAssaultEditor Mac Debug Build",
+				"args": [
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject"
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssaultEditor (DebugGame)",
+				"request": "launch",
+				"program": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/Mac/UnrealEditor-Mac-DebugGame.app/Contents/MacOS/UnrealEditor-Mac-DebugGame",
+				"preLaunchTask": "ObstacleAssaultEditor Mac DebugGame Build",
+				"args": [
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject"
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Launch ObstacleAssaultEditor (Development)",
+				"request": "launch",
+				"program": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor",
+				"preLaunchTask": "ObstacleAssaultEditor Mac Development Build",
+				"args": [
+					"/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject"
+				],
+				"cwd": "/Volumes/developer/ue/UE_5.7",
+				"type": "lldb"
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Mac Development Build",
+				"program": "/Volumes/developer/ue/UE_5.7/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/Volumes/developer/game/ObstacleAssault/ObstacleAssault.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64:${env:PATH}",
+					"DOTNET_ROOT": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64",
+					"DOTNET_HOST_PATH": "/Volumes/developer/ue/UE_5.7/Engine/Binaries/ThirdParty/DotNet/8.0.412/mac-arm64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/Volumes/developer/ue/UE_5.7"
+			}
+		]
+	}
+}
